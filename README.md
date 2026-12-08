@@ -1,5 +1,5 @@
 # 💫 About Me:
-🌱 I’m currently learning QA Automation, C#, Godot and Blender<br>⚡ I have basic and mid understanding about javascript, php, and python<br>
+🌱 I’m currently learning RESTful API like FastAPI, Node.js & PGlite, and QA Automation<br>⚡ I have basic and mid understanding about javascript, php, and python<br>
 
 
 ## 🌐 Socials:
